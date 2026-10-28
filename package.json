@@ -1,0 +1,28 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "```html\r <p>windos开发，linux部署</p>\r ```",
+  "homepage": "https://github.com/JIFF9167/demo#readme",
+  "bugs": {
+    "url": "https://github.com/JIFF9167/demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JIFF9167/demo.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+ "scripts": {
+  "dev": "vite",
+  "build": "vite build",
+  "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.3.5"
+  },
+  "dependencies": {
+    "animejs": "^4.5.0"
+  }
+}
